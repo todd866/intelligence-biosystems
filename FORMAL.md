@@ -11,7 +11,7 @@ This folder adds two reproducible verification layers following the scaffolding 
 
 ```bash
 bash formal/verify.sh
-(cd sim_rs && heavy-slot -- cargo test --release && heavy-slot -- bash run_all.sh)
+(cd sim_rs && cargo test --release && bash run_all.sh)
 ```
 
 ---
