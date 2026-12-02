@@ -1,0 +1,14 @@
+{
+"assay": "cortex_and_landauer_numbers",
+"D_eff_MEG": 300.0,
+"D_crit_mid": 5.0000,
+"D_crit_range": [0.555556, 5.555556],
+"ratio_range": [54.0000, 540.0000],
+"H_dyn_MEG_bits_per_s": 5400.0,
+"kB_T_ln2_J_at_310K": 2.966678e-21,
+"P_Landauer_100bps_W": 2.966678e-19,
+"max_Landauer_bitrate_at_20W": 6.741547e21,
+"collapse_delta_I_log2_100_bits": 6.643856,
+"collapse_E_min_J": 1.971018e-20,
+"published_collapse_E_min_J": 1.9e-20
+}

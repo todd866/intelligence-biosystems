@@ -1,0 +1,32 @@
+{
+"assay": "fig1_vas_and_2d",
+"panel_a_20d_discrete": {
+"n_dim": 20, "collisions": 100, "published_collisions": 100, "steps": 5, "converged": true, "final_l2": 0.000000
+},
+"panel_b_20d_continuous": {
+"n_dim": 20, "n_oscillators": 100, "collisions_during": 0, "collisions_readout": 1, "steps": 4, "converged_tol1": true, "final_l2": 0.799850
+},
+"panel_c_scaling": {
+"fit": {"slope": 5.000000, "intercept": 0.000000, "r2": 1.000000},
+"published_slope": 5.0,
+"rows": [
+    {"n": 10, "discrete_collisions": 50, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": true, "continuous_steps": 6, "continuous_final_l2": 0.6518},
+    {"n": 25, "discrete_collisions": 125, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": true, "continuous_steps": 7, "continuous_final_l2": 0.9243},
+    {"n": 50, "discrete_collisions": 250, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": true, "continuous_steps": 14, "continuous_final_l2": 0.9653},
+    {"n": 100, "discrete_collisions": 500, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": false, "continuous_steps": 1500, "continuous_final_l2": 1.9320},
+    {"n": 150, "discrete_collisions": 750, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": false, "continuous_steps": 2000, "continuous_final_l2": 2.3227},
+    {"n": 250, "discrete_collisions": 1250, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": false, "continuous_steps": 3000, "continuous_final_l2": 2.5261},
+    {"n": 500, "discrete_collisions": 2500, "discrete_converged": true, "continuous_collisions": 1, "continuous_converged_tol1": false, "continuous_steps": 5500, "continuous_final_l2": 4.1002}
+    ]
+},
+"vas_2d_paper_section_3_4": {
+"start": [0, 0], "target": [5, 5],
+"transitions": [[0,2],[0,-1],[1,0],[1,-1]],
+"published_discrete_transitions": 4,
+"exact_bfs_min_steps": 8,
+"exact_bfs_path": [[0,0], [0,2], [0,4], [0,6], [1,6], [2,6], [3,6], [4,6], [5,5]],
+"greedy_converged": true,
+"greedy_steps": 9,
+"greedy_path": [[0,0], [0,2], [1,2], [1,4], [2,4], [3,4], [4,4], [5,4], [5,6], [5,5]]
+}
+}

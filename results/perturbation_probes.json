@@ -1,0 +1,9 @@
+{
+"assay": "perturbation_probes_sec_3_8",
+"note": "Section 3.8 numbers have no released Python script in code/; these probe ContinuousVAS (20D, 100 osc, 50 trials) directly.",
+"baseline_noise_0.03": {"success_rate": 1.0000, "mean_steps": 7.04},
+"zero_noise": {"success_rate": 0.9400, "mean_steps": 8.79, "published_noise_improvement": "15-25%"},
+"coupling_noise_pm20pct": {"success_rate": 1.0000, "mean_steps": 6.22, "published_success": "85-92%"},
+"oscillator_deactivation_15pct": {"success_rate": 0.9400, "mean_steps": 6.79, "published_success": "70-80%"},
+"target_shift_pm15pct": {"success_rate": 0.9400, "mean_steps": 13.91, "slowdown_ratio": 1.977, "published_slowdown": "2-3x"}
+}

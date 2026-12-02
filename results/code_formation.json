@@ -1,0 +1,35 @@
+{
+"assay": "code_formation",
+"params": {"n_dim": 20, "n_paths": 50, "n_trials": 100},
+"published": {
+"weight_concentration": 4.0,
+"top5_weight_share": 0.30,
+"top10_adaptive_usage_share": 0.29,
+"top10_discrete_usage_share_figure1d": 0.17
+},
+"seed_42": {
+"weight_concentration": 3.5461,
+"top5_weight_share": 0.2804,
+"top10_adaptive_usage_share": 0.2820,
+"top10_discrete_on_adaptive_idx_share": 0.1900,
+"top10_discrete_self_sorted_share": 0.2960,
+"adaptive_success_rate": 0.1800,
+"discrete_success_rate": 0.9900,
+"weight_participation_ratio": 28.1070,
+"adaptive_usage_participation_ratio": 46.0405,
+"discrete_usage_participation_ratio": 44.9964
+},
+"ensemble_50_seeds": {
+"weight_concentration_mean": 3.8165, "weight_concentration_std": 0.6350,
+"top5_weight_share_mean": 0.3068, "top5_weight_share_std": 0.0341,
+"top10_adaptive_usage_share_mean": 0.2851, "top10_adaptive_usage_share_std": 0.0099,
+"top10_discrete_on_adaptive_idx_mean": 0.1957, "top10_discrete_on_adaptive_idx_std": 0.0146,
+"top10_discrete_self_sorted_mean": 0.2912, "top10_discrete_self_sorted_std": 0.0118,
+"uniform_null_top10_self_sorted_mean": 0.2868, "uniform_null_top10_self_sorted_std": 0.0126,
+"adaptive_success_rate_mean": 0.2008, "adaptive_success_rate_std": 0.0453,
+"discrete_success_rate_mean": 0.9982, "discrete_success_rate_std": 0.0062,
+"weight_participation_ratio_mean": 25.4774, "weight_participation_ratio_std": 2.3385,
+"adaptive_usage_participation_ratio_mean": 45.9379, "adaptive_usage_participation_ratio_std": 0.7335,
+"discrete_usage_participation_ratio_mean": 45.4749, "discrete_usage_participation_ratio_std": 0.7668
+}
+}
